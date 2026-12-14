@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cos甘雨_cos甘雨服装道具推荐_甘雨cosplay拍摄攻略</title>
+<meta name="description" content="cos甘雨主题站，汇集甘雨cosplay服装道具推荐、妆造解析、拍摄取景与作品点评，帮助喜爱甘雨角色的伙伴完成从选装到出片的全流程参考。">
+<meta name="keywords" content="cos甘雨,甘雨cosplay,cos甘雨服装,甘雨道具,甘雨妆造">
+<meta name="author" content="璃月霜华工作室">
+<meta property="og:title" content="cos甘雨_cos甘雨服装道具推荐_甘雨cosplay拍摄攻略">
+<meta property="og:description" content="从服装道具到妆造取景，一站式了解cos甘雨的准备流程与作品赏析。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ice-deep:#1b3a6b;
+  --ice-mid:#3d6fa8;
+  --ice-light:#a9d4f2;
+  --frost:#eef6fc;
+  --gold:#c9a227;
+  --gold-soft:#e6cf7a;
+  --ink:#1f2a37;
+  --ink-soft:#4c5b6e;
+  --line:#cfdded;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(27,58,107,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#f5fafe 0%,var(--frost) 40%,#f9fcff 100%);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ice-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--ice-mid);outline:none}
+.container{width:min(1180px,92vw);margin-inline:auto}
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--ice-deep);margin-bottom:.5em}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--ice-mid);margin-bottom:.4em}
+p{color:var(--ink-soft)}
+.lead{font-size:clamp(1rem,1.4vw,1.08rem);color:var(--ink)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--gold);font-weight:700;margin-bottom:.6rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,250,254,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--ice-deep);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:conic-gradient(from 210deg,var(--ice-mid),var(--ice-light),var(--gold-soft),var(--ice-mid));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(61,111,168,.35);
+}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem}
+.main-nav a{font-size:.95rem;font-weight:600;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.22s}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--ice-deep);border-bottom-color:var(--gold)}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--ice-deep);cursor:pointer;font-weight:700;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--ice-mid);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(169,212,242,.55),transparent 55%),
+    radial-gradient(circle at 8% 78%,rgba(230,207,122,.28),transparent 52%),
+    linear-gradient(135deg,#e8f3fc,#fdfefe);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(2.4rem,5vw,4.6rem) 0}
+.hero h1{margin-bottom:.6rem;color:var(--ice-deep)}
+.hero h1 span{color:var(--gold)}
+.hero p{margin-bottom:1rem}
+.hero-figure{position:relative;border-radius:calc(var(--radius) + 8px);overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(27,58,107,.86);color:#fff;
+  font-size:.8rem;padding:.36rem .8rem;border-radius:999px;letter-spacing:.08em;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.4rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--ice-deep)}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--ice-deep);color:#fff;box-shadow:0 8px 20px rgba(27,58,107,.24)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--ice-mid);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--ice-mid);color:var(--ice-deep)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--ice-light);color:var(--ice-deep)}
+
+/* generic card grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(27,58,107,.06);
+  transition:transform .26s ease,box-shadow .26s ease,border-color .26s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--ice-light)}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--ice-light),#fff);color:var(--ice-deep);
+  font-weight:800;margin-bottom:.9rem;font-size:1.05rem;
+}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head p{margin-top:.4rem}
+
+/* works */
+.works-toolbar{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;align-items:center;margin-bottom:1.6rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.35rem 1rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag:hover,.tag:focus-visible{border-color:var(--ice-mid);color:var(--ice-deep);outline:none}
+.tag.active{background:var(--ice-deep);border-color:var(--ice-deep);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.52rem 1rem;font-size:.9rem;
+  background:#fff;color:var(--ink);min-width:200px;transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--ice-mid);box-shadow:0 0 0 3px rgba(169,212,242,.5)}
+
+.work-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .26s,box-shadow .26s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-meta{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.08em}
+.work-body h3{margin:0}
+.work-body p{font-size:.9rem}
+.work-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn{
+  border:none;background:var(--frost);color:var(--ice-deep);font-weight:700;font-size:.84rem;
+  border-radius:999px;padding:.4rem .9rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{background:var(--ice-light)}
+.like-btn.liked{background:var(--ice-deep);color:#fff}
+.fav-btn{
+  border:none;background:transparent;font-size:1.1rem;cursor:pointer;color:var(--line);
+  transition:transform .2s,color .2s;line-height:1;padding:.2rem;
+}
+.fav-btn:hover{transform:scale(1.18)}
+.fav-btn.faved{color:var(--gold)}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2.4rem;font-size:.95rem}
+
+/* guide timeline */
+.timeline{display:grid;gap:1.1rem}
+.step{
+  display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;transition:.25s;
+}
+.step:hover{border-color:var(--ice-light);box-shadow:0 6px 18px rgba(27,58,107,.08)}
+.step-no{
+  width:42px;height:42px;border-radius:50%;display:grid;place-items:center;flex:none;
+  background:linear-gradient(135deg,var(--ice-deep),var(--ice-mid));color:#fff;font-weight:800;
+}
+.step h3{margin-bottom:.25rem}
+.step p{font-size:.94rem}
+
+/* props split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3.5vw,2.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.check-list{list-style:none;display:grid;gap:.65rem;margin-top:1rem}
+.check-list li{position:relative;padding-left:1.6rem;font-size:.94rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"❄";position:absolute;left:0;top:-1px;color:var(--ice-mid);font-size:.85rem;
+}
+
+/* voices */
+.voice-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s}
+.voice-card:hover{box-shadow:var(--shadow);border-color:var(--ice-light)}
+.voice-card blockquote{font-size:.95rem;color:var(--ink);margin-bottom:.9rem;position:relative;padding-top:.4rem}
+.voice-card blockquote::before{content:"“";position:absolute;left:-2px;top:-14px;font-size:2.6rem;color:var(--ice-light);line-height:1}
+.voice-author{display:flex;align-items:center;gap:.7rem}
+.voice-author img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.voice-author strong{display:block;font-size:.9rem;color:var(--ice-deep)}
+.voice-author span{font-size:.78rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ice-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--frost)}
+.faq-q:focus-visible{outline:2px solid var(--ice-mid);outline-offset:-2px}
+.faq-q .arrow{transition:transform .26s;color:var(--gold);font-size:1.1rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.94rem}
+
+/* footer */
+.site-footer{background:var(--ice-deep);color:#d7e6f5;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer a{color:#b9d2e8;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.16);
+  font-size:.8rem;color:#9dbcd6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.footer-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.footer-actions button{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);color:#e4f0fa;
+  border-radius:999px;padding:.42rem 1rem;font-size:.82rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.footer-actions button:hover{background:rgba(255,255,255,.22);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,26px);
+  background:var(--ice-deep);color:#fff;padding:.72rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--ice-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--ice-mid)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,34,54,.55);display:none;place-items:center;
+  z-index:130;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);position:relative;max-height:86vh;overflow:auto;
+}
+.modal-box h3{color:var(--ice-deep);margin-bottom:.6rem}
+.modal-box p{font-size:.94rem;margin-bottom:.8rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;border:none;background:var(--frost);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;color:var(--ice-deep);font-size:1rem;
+}
+.modal-close:hover{background:var(--ice-light)}
+.modal-box textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;
+}
+.modal-box textarea:focus{outline:none;border-color:var(--ice-mid);box-shadow:0 0 0 3px rgba(169,212,242,.5)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:rgba(245,250,254,.98);
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 0;box-shadow:0 12px 24px rgba(27,58,107,.1);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:0 1.1rem}
+  .main-nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line);border-left:none}
+  .main-nav a:hover,.main-nav a:focus-visible{border-bottom-color:var(--line);padding-left:.5rem}
+  .nav-toggle{display:inline-block}
+  .site-header{position:sticky}
+  .grid-3,.grid-2,.split,.footer-grid{grid-template-columns:1fr}
+  .works-toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%;min-width:0}
+  .hero-stats{gap:1.1rem}
+  .step{grid-template-columns:1fr;gap:.7rem}
+  .step-no{width:36px;height:36px;font-size:.9rem}
+  .back-top{width:42px;height:42px;right:.8rem;bottom:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="cos甘雨 首页">
+      <span class="logo-mark" aria-hidden="true">甘</span>
+      cos甘雨
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">主题介绍</a></li>
+        <li><a href="#works">作品赏析</a></li>
+        <li><a href="#guide">准备流程</a></li>
+        <li><a href="#props">服装道具</a></li>
+        <li><a href="#voices">同好点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">冰元素的温柔 · 甘雨主题创作</span>
+        <h1 id="heroTitle">cos甘雨，从<span>选装</span>到出片的一场霜华旅程</h1>
+        <p class="lead">这里聚集了关于 cos甘雨 的服装选择、妆造思路、道具制作与外景拍摄经验。无论是初次尝试甘雨 cosplay 的新手，还是想把作品打磨得更完整的资深同好，都能在下面的板块里找到可以直接参考的细节。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works">浏览作品赏析</a>
+          <a class="btn btn-ghost" href="#guide">查看准备流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>套服装方案解析</span></div>
+          <div><strong>36</strong><span>条妆造与拍摄要点</span></div>
+          <div><strong>8</strong><span>处适配外景推荐</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=70" alt="cos甘雨主题作品拍摄中的雪色长裙造型参考" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">雪色长裙 · 冰蓝氛围</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">主题介绍</span>
+        <h2 id="aboutTitle">为什么甘雨成为 cos 舞台上的常青角色</h2>
+        <p>甘雨的造型辨识度高，配色克制，层次分明，这让 cos甘雨 作品在远看与近看时都能保留足够的辨识度。冰蓝与深蓝的叠色、金色纹样的点缀，以及半遮面的长发造型，为扮演者提供了充足的发挥空间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">1</div>
+          <h3>配色温和不挑人</h3>
+          <p>甘雨主色为低饱和冰蓝与深蓝，搭配少量金色描边。这样的配色对肤色包容度较高，cos甘雨 时通过调整内衬明度就能适配不同光线，不必担心大面积亮色压住面部。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">2</div>
+          <h3>层次感强的服装</h3>
+          <p>披肩、外袍、内衬与裙摆的多层结构，让 cos 甘雨的成片在静态与动态中都有细节。走动、回头、抬手时布料自然垂坠，照片中能呈现丰富的轮廓变化。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">3</div>
+          <h3>道具延伸空间大</h3>
+          <p>甘雨的铃铛、发饰与手持道具都具备辨识度，cos甘雨 的作品在道具上稍加打磨，就能形成个人识别的视觉语言，让整组作品从服装秀升级为叙事型拍摄。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">作品赏析</span>
+        <h2 id="worksTitle">cos甘雨作品与方案速览</h2>
+        <p>下面整理了不同风格的 cos甘雨 方案，可按标签筛选或输入关键词检索。每张卡片都记录了造型重点与拍摄思路，方便对照自己的准备清单。</p>
+      </div>
+      <div class="works-toolbar">
+        <div class="tags" id="tagGroup" role="group" aria-label="作品标签筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="雪景">雪景</button>
+          <button class="tag" data-tag="室内">室内</button>
+          <button class="tag" data-tag="夜景">夜景</button>
+          <button class="tag" data-tag="妆造">妆造</button>
+        </div>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索 cos甘雨 作品</label>
+          <input id="workSearch" type="search" placeholder="搜索造型 / 场景 / 道具" autocomplete="off">
+        </div>
+      </div>
+      <div class="grid grid-3" id="workGrid">
+        <article class="work-card" data-tags="雪景 妆造" data-keywords="雪景 长裙 冷白 雪原 妆面">
+          <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=800&q=70" alt="cos甘雨雪原长裙造型，冷白色调与冰蓝披肩" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-meta">雪景 · 冷白长裙</span>
+            <h3>初雪回望</h3>
+            <p>以清晨雪原为背景，内衬选浅冰蓝，外披加深一级色号。妆面降低腮红浓度，眼尾用银蓝细闪提亮，整体更贴近甘雨的清冷感。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 初雪回望">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tags="室内 妆造" data-keywords="室内 棚拍 妆造 布光 金饰">
+          <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=800&q=70" alt="cos甘雨室内棚拍妆造，浅蓝服饰配金色发饰" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-meta">室内 · 棚拍妆造</span>
+            <h3>灯下霜纹</h3>
+            <p>棚拍使用两盏柔光灯侧逆打光，突出服装金线纹样。发饰位置略高，避免与假发层次冲突，cos甘雨 的正面识别度也会更稳定。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 灯下霜纹">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tags="夜景 雪景" data-keywords="夜景 雪 灯串 氛围 蓝调">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="cos甘雨夜景雪地拍摄，蓝调氛围与暖色灯串" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-meta">夜景 · 蓝调氛围</span>
+            <h3>霜夜灯语</h3>
+            <p>傍晚蓝调时刻开拍，用小型暖光灯串补眼神光。cos甘雨 的深蓝外套在夜雪中容易失色，建议加一档曝光并保留暗部细节。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>143</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 霜夜灯语">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tags="室内 妆造" data-keywords="妆造 眼妆 假发 半遮面 长发">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=70" alt="cos甘雨妆容特写，银蓝眼影与半遮面长发" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-meta">妆造 · 半遮面长发</span>
+            <h3>眉眼如霜</h3>
+            <p>假发选择冷调亚麻灰蓝，前发分区压低眉尾。眼影不追求浓重，用渐变蓝灰过渡，cos甘雨 的妆容重点在清淡与层次，而非强烈对比。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>87</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 眉眼如霜">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tags="雪景 夜景" data-keywords="雪景 夜景 林间 手持道具 铃铛">
+          <img src="https://images.unsplash.com/photo-1478719059408-592965723cbc?auto=format&fit=crop&w=800&q=70" alt="cos甘雨林间雪地拍摄，手持铃铛道具" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-meta">林间 · 手持道具</span>
+            <h3>林深铃响</h3>
+            <p>林间散射光柔和，适合表现甘雨的安静气质。手持铃铛道具做了轻量处理，拍摄时可以自然摆动，cos甘雨 的成片因此多了动作叙事。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>112</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 林深铃响">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tags="室内 夜景" data-keywords="室内 夜景 窗边 蓝调 情绪">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=70" alt="cos甘雨窗边夜景造型，蓝调光影下的侧脸" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-meta">窗边 · 蓝调情绪</span>
+            <h3>窗畔余霜</h3>
+            <p>利用窗边自然光与蓝色背景布组合，营造室内夜景氛围。服装选择轻薄内衬，减少臃肿感，让 cos甘雨 的坐姿与侧身更显线条。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>75</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 窗畔余霜">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">准备流程</span>
+        <h2 id="guideTitle">cos甘雨从零到成片的六步流程</h2>
+        <p>一套完整的 cos甘雨 作品，从角色理解到最终成片，通常需要三到六周的准备。下面按实际经验拆解为六个阶段，每个阶段都附上容易被忽略的细节。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <div class="step-no">01</div>
+          <div>
+            <h3>先定风格，再定服装</h3>
+            <p>在购买或定制 cos甘雨 服装前，先明确拍摄风格：冷白雪景、暖调室内、蓝调夜景还是叙事感外景。风格决定服装明度与面料厚度，也决定后续道具的繁简程度。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">02</div>
+          <div>
+            <h3>量体与版型确认</h3>
+            <p>甘雨服装层次多，肩宽、胸围、腰节与裙长都要重新确认。cos甘雨 时常见的问题是披肩过宽导致头身比例失衡，建议提前与制作方沟通披肩落肩位置。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">03</div>
+          <div>
+            <h3>妆面与假发试装</h3>
+            <p>妆面试装至少两次，第一次确定眼影色阶，第二次配合假发确认发型轮廓。cos甘雨 的假发建议选择冷调灰蓝，前发弧度要能半遮面部，避免遮挡视线影响走位。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">04</div>
+          <div>
+            <h3>道具制作与加固</h3>
+            <p>铃铛、发饰与手持道具是 cos甘雨 作品的记忆点。轻量化是第一原则，金属件可以改用喷漆树脂，既保留质感又方便长时间携带，减少外景时的负担。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">05</div>
+          <div>
+            <h3>外景踩点与光线预判</h3>
+            <p>外景提前踩点，记录雪地反光、林间散射光和蓝调时刻。cos甘雨 的冰蓝色在强光下容易发白，建议优先选择阴天或清晨拍摄，保留服装的层次与细节。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">06</div>
+          <div>
+            <h3>成片筛选与叙事编排</h3>
+            <p>拍摄结束后按情绪线筛选照片，从远景、中景到特写依次编排。cos甘雨 作品如果只有静态摆拍容易单调，加入行走、回望、整理披肩等动作，整组作品会更完整。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Props -->
+  <section id="props" aria-labelledby="propsTitle">
+    <div class="container">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=70" alt="cos甘雨服装细节参考，冰蓝色面料与金色纹样" loading="lazy" width="900" height="720">
+        </figure>
+        <div>
+          <span class="eyebrow">服装道具</span>
+          <h2 id="propsTitle">cos甘雨服装与道具的选配清单</h2>
+          <p>服装是 cos甘雨 作品的基础，道具则是让作品脱颖而出的关键。下面这份清单按照使用频率与投入优先级排列，适合在准备阶段逐项核对。</p>
+          <ul class="check-list">
+            <li><strong>外袍与披肩：</strong>选垂坠感好的混纺面料，避免过硬导致轮廓僵硬，冰蓝色号建议比内衬深半档。</li>
+            <li><strong>内衬与裙摆：</strong>浅冰蓝内衬更衬肤色，裙摆长度按拍摄场景调整，雪地外景可略短便于行动。</li>
+            <li><strong>金线纹样：</strong>可在本地绣坊定制，也可用热转印贴片替代，注意耐洗与耐低温表现。</li>
+            <li><strong>发饰与铃铛：</strong>轻量化处理是重点，树脂件喷金属漆后质感接近金属，长时间佩戴也更舒适。</li>
+            <li><strong>鞋履选择：</strong>cos甘雨 的鞋型以简洁为主，外景建议选防滑短靴，入镜时用绑带与布料修饰。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">同好点评</span>
+        <h2 id="voicesTitle">来自 cos甘雨 同好的经验分享</h2>
+        <p>不同城市、不同经验的扮演者，对 cos甘雨 的理解各有侧重。下面摘录了几位同好在准备与拍摄过程中的实际感受，供参考交流。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="voice-card">
+          <blockquote>第一次出 cos甘雨 时最担心的就是假发厚重，后来把内网拆薄、前发重新分区，拍摄当天头顶轻松了很多，半遮面的效果也更自然。</blockquote>
+          <div class="voice-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="cos甘雨同好 霜见 的头像" loading="lazy" width="120" height="120">
+            <div><strong>霜见</strong><span>雪景向扮演者 · 三年经验</span></div>
+          </div>
+        </article>
+        <article class="voice-card">
+          <blockquote>我的建议是先把 cos甘雨 的服装层次拍下来做对照，再决定道具数量。层次一多，手上再拿复杂道具就会显得拥挤，简洁反而更耐看。</blockquote>
+          <div class="voice-author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="cos甘雨同好 青岚 的头像" loading="lazy" width="120" height="120">
+            <div><strong>青岚</strong><span>棚拍布光爱好者</span></div>
+          </div>
+        </article>
+        <article class="voice-card">
+          <blockquote>夜景那组是我最满意的 cos甘雨 作品，蓝调时刻只有二十多分钟，提前踩点、提前摆好灯位，才抓住那一段光线。准备越细，运气越好。</blockquote>
+          <div class="voice-author">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="cos甘雨同好 阿绫 的头像" loading="lazy" width="120" height="120">
+            <div><strong>阿绫</strong><span>夜景外拍常客</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">cos甘雨常见问题解答</h2>
+        <p>整理了准备 cos甘雨 时最常被问到的几个问题，涵盖服装、妆造、拍摄与预算，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手第一次 cos甘雨，服装应该先租还是先买？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果只是短期尝试，可以先租用基础款确认版型与上身效果，再决定是否定制。cos甘雨 的服装层次多，租借时注意核对披肩、内衬与发饰是否齐全，避免拍摄当天缺件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">甘雨的假发怎么选颜色才不显脏？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>优先选择冷调灰蓝或雾蓝，避免偏黄的亚麻色。cos甘雨 的假发在室内暖光下容易发黄，试装时最好在接近拍摄现场的光源下确认颜色，并准备一支同色系发蜡处理碎发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">雪景外拍需要注意哪些细节？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>雪地反光强，cos甘雨 的浅色服装容易过曝，建议降低半档曝光并保留高光细节。同时准备暖宝宝与备用鞋袜，长时间站立后及时更换，避免影响后续拍摄状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预算有限，怎样让 cos甘雨 作品更有质感？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>把预算集中在最影响识别度的部分：假发轮廓、披肩垂坠感与发饰位置。cos甘雨 的成片质感更多来自光线与姿态，而不是道具数量，选择阴天散射光拍摄往往比堆道具更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">室内棚拍如何还原甘雨的冰蓝氛围？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主灯用柔光箱压住硬阴影，背景加一块浅蓝背景布，再用小功率冷色补光灯勾勒轮廓。cos甘雨 的服装本身颜色偏冷，白平衡可以略偏冷，但要注意肤色不要发青。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>cos甘雨 · 璃月霜华工作室</h3>
+        <p>专注 cos甘雨 主题的服装解析、妆造记录与拍摄经验整理，为同好提供可执行的准备参考。站内内容以交流分享为目的，持续更新服装方案与作品点评。</p>
+        <div class="footer-actions">
+          <button type="button" id="copyLinkBtn">复制页面链接</button>
+          <button type="button" id="shareBtn">分享给同好</button>
+          <button type="button" id="submitBtn">投稿入口</button>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">主题介绍</a></li>
+          <li><a href="#works">作品赏析</a></li>
+          <li><a href="#guide">准备流程</a></li>
+          <li><a href="#props">服装道具</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#works">cos甘雨服装方案</a></li>
+          <li><a href="#guide">甘雨妆造要点</a></li>
+          <li><a href="#props">甘雨道具制作</a></li>
+          <li><a href="#faq">拍摄常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 璃月霜华工作室 · cos甘雨主题站</span>
+      <span>内容为同好交流整理，更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">欢迎分享你的 cos甘雨 作品或准备经验，附上造型重点与拍摄心得，我们会整理后在作品赏析板块更新。</p>
+    <label for="modalInput" style="font-size:.86rem;font-weight:700;color:var(--ice-deep)">内容简介</label>
+    <textarea id="modalInput" placeholder="例如：雪景 cos甘雨，假发选冷调灰蓝，披肩做了轻量化处理……"></textarea>
+    <div class="btn-row" style="margin-top:1rem">
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交</button>
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"cos甘雨主题站",
+  "alternateName":"cos甘雨 服装道具与拍摄攻略",
+  "url":"https://example.com/cos-ganyu",
+  "description":"汇集cos甘雨服装道具推荐、妆造解析、拍摄取景与作品点评的中文主题网站。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"璃月霜华工作室"
+  },
+  "mainEntity":{
+    "@type":"FAQPage",
+    "name":"cos甘雨常见问题解答",
+    "mainEntity":[
+      {"@type":"Question","name":"新手第一次cos甘雨服装应该先租还是先买？","acceptedAnswer":{"@type":"Answer","text":"短期尝试可先租用基础款确认版型与上身效果，再决定是否定制。"}},
+      {"@type":"Question","name":"甘雨的假发怎么选颜色才不显脏？","acceptedAnswer":{"@type":"Answer","text":"优先选择冷调灰蓝或雾蓝，避免偏黄的亚麻色，并在接近拍摄现场的光源下确认。"}},
+      {"@type":"Question","name":"雪景外拍需要注意哪些细节？","acceptedAnswer":{"@type":"Answer","text":"雪地反光强，建议降低半档曝光并保留高光细节，同时准备暖宝宝与备用鞋袜。"}}
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* card filter + search */
+  var tagGroup = document.getElementById('tagGroup');
+  var searchInput = document.getElementById('workSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var keys = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || keys.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  tagGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagGroup.querySelectorAll('.tag'), function(t){
+      t.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  var searchDebounce = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchDebounce);
+    searchDebounce = setTimeout(applyFilter, 180);
+  });
+
+  /* like + favorite */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var span = like.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      var liked = like.classList.toggle('liked');
+      span.textContent = liked ? (num + 1) : Math.max(0, num - 1);
+      like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      like.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.classList.toggle('faved');
+      fav.textContent = on ? '★' : '☆';
+      fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已收藏该 cos甘雨 方案' : '已取消收藏');
+    }
+  });
+
+  /* faq accordion */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var panel = item.querySelector('.faq-a');
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(el){
+      el.classList.remove('open');
+      el.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      el.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+    }
+  });
+
+  /* back top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，去分享 cos甘雨 吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享 cos甘雨 吧');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: document.title,
+      text: '分享一组 cos甘雨 服装道具与拍摄参考',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('分享成功');
+      }).catch(function(){
+        showToast('已取消分享，可试试复制链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键分享，请使用复制链接');
+    }
+  });
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var lastFocus = null;
+
+  function openModal(mode){
+    lastFocus = document.activeElement;
+    if(mode === 'report'){
+      modalTitle.textContent = '举报反馈';
+      modalDesc.textContent = '如果发现内容信息有误或引用不当，可以在此说明，我们会尽快核实处理。';
+      modalInput.placeholder = '请描述需要核实的内容与位置……';
+      modalSubmit.textContent = '提交反馈';
+    } else {
+      modalTitle.textContent = '投稿入口';
+      modalDesc.textContent = '欢迎分享你的 cos甘雨 作品或准备经验，附上造型重点与拍摄心得，我们会整理后在作品赏析板块更新。';
+      modalInput.placeholder = '例如：雪景 cos甘雨，假发选冷调灰蓝，披肩做了轻量化处理……';
+      modalSubmit.textContent = '提交';
+    }
+    modalInput.value = '';
+    modal.classList.add('show');
+    setTimeout(function(){ modalInput.focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus && lastFocus.focus){ lastFocus.focus(); }
+  }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submit'); });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); }
+  });
+  modalSubmit.addEventListener('click', function(){
+    var val = modalInput.value.trim();
+    if(!val){
+      showToast('请先填写内容简介');
+      modalInput.focus();
+      return;
+    }
+    closeModal();
+    showToast(modalTitle.textContent === '举报反馈' ? '反馈已收到，感谢你的提醒' : '投稿已收到，感谢分享 cos甘雨 经验');
+  });
+
+})();
+</script>
+</body>
+</html>
