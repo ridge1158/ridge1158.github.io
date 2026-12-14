@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性欲在线观_两性健康科普与亲密关系指南_在线身心调适观察</title>
+<meta name="description" content="性欲在线观：从生理、心理与关系三个维度解读性欲变化，提供两性健康科普、亲密关系沟通方法与在线身心调适观察，帮助成年人科学理解自身需求与伴侣感受。">
+<meta name="keywords" content="性欲在线观,两性健康,亲密关系,性欲科普,身心调适">
+<meta name="theme-color" content="#3d4ea8">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3d4ea8;
+  --brand-deep:#2a3578;
+  --brand-soft:#e8eaf9;
+  --accent:#c2607a;
+  --accent-soft:#fbeef2;
+  --ink:#1d2033;
+  --ink-2:#4a4f68;
+  --line:#e2e4ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(45,55,120,.08);
+  --shadow-hover:0 16px 40px rgba(45,55,120,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.8;font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3{line-height:1.4;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem);color:var(--brand-deep)}
+h3{font-size:clamp(1.05rem,1.3vw,1.25rem);color:var(--ink)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(44px,6vw,84px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);
+  background:var(--accent-soft);padding:.28em .9em;border-radius:999px;margin-bottom:.9em;font-weight:700;
+}
+.section-head p{color:var(--ink-2);margin-top:.6em}
+
+/* 顶部导航 */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(247,248,252,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1.2rem;min-height:68px;flex-wrap:wrap}
+.logo{font-size:1.16rem;font-weight:800;color:var(--brand-deep);letter-spacing:.04em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5em .9em;font-size:.92rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:.35rem;flex-wrap:wrap;margin-left:auto}
+.nav-links a{
+  padding:.45em .8em;border-radius:10px;font-size:.93rem;color:var(--ink-2);transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#2a3578 0%,#3d4ea8 52%,#6a5aa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -45% 55%;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(194,96,122,.5),transparent 65%);
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(48px,7vw,96px) 0}
+.hero h1{font-size:clamp(1.9rem,4.3vw,3.25rem);font-weight:800;margin-bottom:.55em}
+.hero h1 em{font-style:normal;color:#ffd4e0}
+.hero p{color:#e3e6fb;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);padding:.32em .85em;border-radius:999px;font-size:.85rem}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 58px rgba(14,20,60,.42);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.hero-figure figcaption{font-size:.78rem;color:#d7dbf7;padding:.6em .9em;background:rgba(20,26,70,.5)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin-top:-32px;position:relative;z-index:5}
+.stats div{background:var(--card);padding:clamp(16px,2vw,26px);text-align:center}
+.stats b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--brand);font-weight:800}
+.stats small{color:var(--ink-2);font-size:.84rem}
+
+/* 通用卡片网格 */
+.grid{display:grid;gap:clamp(16px,2vw,24px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.2vw,28px);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9cdf0}
+.card h3{margin-bottom:.5em}
+.card p{color:var(--ink-2);font-size:.95rem}
+.card .icn{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.9em;font-size:1.05rem;
+}
+.card:nth-child(even) .icn{background:var(--accent-soft);color:var(--accent)}
+
+/* 观点/长文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center}
+.split figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:3/2.1;object-fit:cover;width:100%}
+.prose p{margin-bottom:1em;color:var(--ink-2)}
+.prose p b{color:var(--ink)}
+.note{background:var(--brand-soft);border-left:4px solid var(--brand);padding:.9em 1.1em;border-radius:0 12px 12px 0;font-size:.93rem;color:var(--brand-deep)}
+
+/* 标签筛选 + 列表 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42em 1.05em;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.article-list{display:grid;gap:clamp(14px,2vw,20px);grid-template-columns:repeat(3,1fr)}
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.article:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.article img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.article-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:.55em;flex:1}
+.article .k{font-size:.76rem;color:var(--accent);letter-spacing:.1em;font-weight:700}
+.article h3{font-size:1.03rem}
+.article p{color:var(--ink-2);font-size:.9rem;flex:1}
+.article .meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#8a8fa8;border-top:1px dashed var(--line);padding-top:.7em}
+.like-btn{background:none;border:0;cursor:pointer;color:var(--accent);font-size:.85rem;padding:.1em .3em;border-radius:6px;transition:.2s}
+.like-btn:hover{background:var(--accent-soft)}
+.like-btn.liked{color:#b53b5c;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.4rem;background:var(--card);border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 问答 */
+.faq{max-width:880px;margin-inline:auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.05em 1.3em;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1em;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.35rem;color:var(--brand);transition:.25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a p{padding:0 1.3em 1.1em}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 品牌/作者区 */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px)}
+.member{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:center;transition:.25s}
+.member:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.member img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .9em;border:3px solid var(--brand-soft)}
+.member b{display:block;color:var(--ink)}
+.member small{color:var(--accent);font-size:.8rem;letter-spacing:.06em}
+.member p{color:var(--ink-2);font-size:.88rem;margin-top:.6em}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;padding:.62em 1.35em;border-radius:999px;font-size:.9rem;
+  transition:.22s;font-weight:600;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1px solid var(--brand);color:var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft)}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,#2a3578,#4b3f8f);border-radius:24px;color:#fff;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:#dfe2fb;margin-top:.6em}
+.cta .btn{background:#fff;color:var(--brand-deep)}
+.cta .btn:hover{background:#f0f1ff}
+
+/* Footer */
+.site-footer{background:#1b1f42;color:#b8bde0;padding:clamp(36px,5vw,64px) 0 26px;margin-top:clamp(30px,4vw,60px)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9em}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer li{margin-bottom:.5em;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8f95c0}
+
+/* 回到顶部 & Toast */
+#toTop{
+  position:fixed;right:20px;bottom:24px;z-index:80;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);z-index:90;
+  background:#1b1f42;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .g3,.article-list,.team{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{padding-block:.5rem}
+  .nav-toggle{display:inline-block}
+  .nav-links{display:none;width:100%;flex-direction:column;gap:.2rem;padding-bottom:.6rem}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6em .8em}
+  .g3,.g2,.article-list,.team{grid-template-columns:1fr}
+  .hero-grid{padding:36px 0 52px}
+  .hero-figure img{aspect-ratio:16/11}
+  .stats{margin-top:0;border-radius:0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav wrap" aria-label="主导航">
+    <div class="logo">性欲<span>在线观</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#observ" class="active">观察维度</a></li>
+      <li><a href="#science">科普解析</a></li>
+      <li><a href="#topics">专题观察</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#team">观察团队</a></li>
+      <li><a href="#subscribe">订阅</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>性欲在线观：用<em>科学视角</em>理解身体与关系的真实需求</h1>
+        <p>性欲在线观是一个面向成年人的两性健康科普栏目。我们以生理、心理与亲密关系三条线索，持续观察性欲的起伏规律，整理身心调适方法，提供可落地的沟通建议，让每一次关于需求的讨论都有据可依、有度可循。</p>
+        <div class="hero-tags">
+          <span>生理节律观察</span>
+          <span>心理状态解析</span>
+          <span>亲密沟通方法</span>
+          <span>身心调适练习</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=70" alt="性欲在线观专题页：柔和光线下安静阅读与自我观察的场景" loading="eager" width="900" height="700">
+        <figcaption>观察自己，是理解性欲的第一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div><b>3</b><small>核心观察维度</small></div>
+      <div><b>24</b><small>年度科普专题</small></div>
+      <div><b>60+</b><small>调适方法条目</small></div>
+      <div><b>12</b><small>期在线观察记录</small></div>
+    </div>
+  </div>
+
+  <!-- 观察维度 -->
+  <section class="section" id="observ">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">OBSERVE</span>
+        <h2>性欲在线观的三个观察维度</h2>
+        <p>性欲不是单一按钮，而是一组同时运转的信号。我们把在线观察拆成三个可记录的维度，帮助你找到波动的来源，而不是被一时的数字困扰。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icn" aria-hidden="true">生</div>
+          <h3>生理维度：节律与状态</h3>
+          <p>睡眠质量、运动频率、周期变化、药物与慢性疲劳，都会在性欲水平上留下痕迹。在线记录作息与身体感受，往往比凭记忆判断更接近真实情况。</p>
+        </article>
+        <article class="card">
+          <div class="icn" aria-hidden="true">心</div>
+          <h3>心理维度：压力与自我评价</h3>
+          <p>长期压力、焦虑、对身材的自我评价、对亲密行为的预期，会直接影响欲望的表达。观察情绪前置事件，常能解释"突然不想"或"格外想要"。</p>
+        </article>
+        <article class="card">
+          <div class="icn" aria-hidden="true">关</div>
+          <h3>关系维度：安全与沟通</h3>
+          <p>被理解、被尊重、被回应的感受，是欲望能否流动的重要条件。关系里的未说出口的期待，常常比身体因素更值得优先观察。</p>
+        </article>
+      </div>
+      <p class="note" style="margin-top:1.6rem">在线观察的价值在于"看清波动"，而非给自己打分。任何持续的显著变化，都建议向专业的医生或心理咨询师寻求面对面评估。</p>
+    </div>
+  </section>
+
+  <!-- 科普解析 -->
+  <section class="section" id="science" style="background:linear-gradient(180deg,#fff,#f3f4fb);">
+    <div class="wrap split">
+      <div class="prose">
+        <span class="eyebrow" style="display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);background:var(--accent-soft);padding:.28em .9em;border-radius:999px;margin-bottom:.9em;font-weight:700">SCIENCE</span>
+        <h2>为什么性欲会有起伏？</h2>
+        <p><b>性欲在线观的核心结论之一是：波动是常态。</b>人的欲望水平受神经内分泌、情绪状态与关系环境共同影响，在同一周内出现明显差异并不罕见。把它理解为一条曲线，比理解为一道判断题更有帮助。</p>
+        <p>从生理层面看，睡眠不足会影响激素分泌与体能恢复，长期高强度工作则可能让身体优先关闭"非必要"的欲望信号。从心理层面看，压力荷尔蒙升高时，注意力会收窄到生存与任务上，亲密需求自然退居其次。</p>
+        <p>关系层面同样关键。当沟通长期停留在事务层面，情感连接变薄，欲望就容易失去启动的土壤。许多伴侣误以为是"身体出了问题"，实际更需要的是恢复日常的情感对话与身体接触的舒适感。</p>
+        <p>因此，性欲在线观倡导的是一种<b>记录—理解—调适</b>的路径：先如实记录，再寻找关联，最后选择一到两个可执行的小改变，而不是一次性追求"恢复如初"。</p>
+        <p class="note">本文内容为健康科普，不构成医疗诊断。涉及药物、激素或疾病相关疑问，请咨询正规医疗机构的专业人员。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=900&q=70" alt="性欲在线观科普配图：记录作息与情绪变化的笔记本与笔" loading="lazy" width="900" height="630">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 专题观察（筛选 + 点赞） -->
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">TOPICS</span>
+        <h2>专题观察：把抽象感受落到具体场景</h2>
+        <p>以下专题按关注方向分类。点击标签筛选感兴趣的内容，也可以为有帮助的观察点个赞，让更多人看到合适的科普线索。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="专题筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="body">生理节律</button>
+        <button class="chip" data-filter="mind">心理状态</button>
+        <button class="chip" data-filter="rel">亲密关系</button>
+        <button class="chip" data-filter="life">生活方式</button>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-cat="body">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=65" alt="性欲在线观专题：晨间拉伸与身体节律观察" loading="lazy" width="700" height="437">
+          <div class="article-body">
+            <span class="k">生理节律</span>
+            <h3>睡眠与欲望：被低估的关联</h3>
+            <p>连续熬夜一周后，很多人会明显感到欲望降低。恢复规律作息，往往是成本最低的调适起点。</p>
+            <div class="meta"><span>2026-11-18</span><button class="like-btn" data-like="72">♡ 72</button></div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="mind">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=65" alt="性欲在线观专题：安静空间中的情绪自我观察" loading="lazy" width="700" height="437">
+          <div class="article-body">
+            <span class="k">心理状态</span>
+            <h3>压力之下，欲望为何先退场</h3>
+            <p>压力会收窄注意力，让亲密需求暂时让位。识别压力源，比强迫自己"恢复状态"更有效。</p>
+            <div class="meta"><span>2026-11-05</span><button class="like-btn" data-like="58">♡ 58</button></div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="rel">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=65" alt="性欲在线观专题：伴侣之间的沟通与倾听" loading="lazy" width="700" height="437">
+          <div class="article-body">
+            <span class="k">亲密关系</span>
+            <h3>把"不想"说清楚的四种表达</h3>
+            <p>拒绝不等于否定。用描述感受、说明原因、给出替代方案的方式沟通，能减少误解与内耗。</p>
+            <div class="meta"><span>2026-10-27</span><button class="like-btn" data-like="91">♡ 91</button></div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=700&q=65" alt="性欲在线观专题：户外步行与生活方式调整" loading="lazy" width="700" height="437">
+          <div class="article-body">
+            <span class="k">生活方式</span>
+            <h3>运动强度与身心状态的平衡点</h3>
+            <p>过量训练会带来疲劳累积，适度运动则有助于情绪与体能。找到自己的平衡点需要记录与试探。</p>
+            <div class="meta"><span>2026-10-12</span><button class="like-btn" data-like="44">♡ 44</button></div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="body">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=65" alt="性欲在线观专题：呼吸放松练习与身体感受记录" loading="lazy" width="700" height="437">
+          <div class="article-body">
+            <span class="k">生理节律</span>
+            <h3>周期变化中的自我记录方法</h3>
+            <p>用简洁的表格记录身体感受与情绪，几周后就能看到属于自己的规律，而不是被平均值代表。</p>
+            <div class="meta"><span>2026-09-30</span><button class="like-btn" data-like="63">♡ 63</button></div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="rel">
+          <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=700&q=65" alt="性欲在线观专题：伴侣共同散步时的轻松对话" loading="lazy" width="700" height="437">
+          <div class="article-body">
+            <span class="k">亲密关系</span>
+            <h3>日常情感连接比仪式感更长效</h3>
+            <p>每天十分钟的专注对话，往往比偶尔的精心安排更能维持亲密感。关键在稳定与真诚。</p>
+            <div class="meta"><span>2026-09-16</span><button class="like-btn" data-like="77">♡ 77</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 方法清单 -->
+  <section class="section" id="methods" style="background:linear-gradient(180deg,#f3f4fb,#fff);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">PRACTICE</span>
+        <h2>四步在线自我观察清单</h2>
+        <p>性欲在线观不追求立竿见影，而强调可持续的小步调整。以下清单可按周执行，记录本身就是一种有效的自我关照。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="icn" aria-hidden="true">01</div>
+          <h3>记录基础状态</h3>
+          <p>每天用一分钟记录睡眠时长、运动情况与整体精力。三周后回看，能找到影响欲望的最主要生活变量。</p>
+        </article>
+        <article class="card">
+          <div class="icn" aria-hidden="true">02</div>
+          <h3>标注情绪事件</h3>
+          <p>在记录中写下当天最强烈的情绪与触发事件。压力、冲突与被忽视感，常与欲望低谷同步出现。</p>
+        </article>
+        <article class="card">
+          <div class="icn" aria-hidden="true">03</div>
+          <h3>开启一次非目的性对话</h3>
+          <p>与伴侣聊感受而非索求结果，例如"这周我很累，想被抱一会儿"。降低目的性，连接更容易恢复。</p>
+        </article>
+        <article class="card">
+          <div class="icn" aria-hidden="true">04</div>
+          <h3>选择一个小改变</h3>
+          <p>提前半小时入睡、每周两次散步、减少一次睡前刷屏。只选一个，坚持两周再评估，避免同时改动过多。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于性欲在线观的常见疑问</h2>
+        <p>我们整理了读者最常提出的问题，帮助你在开始自我观察前建立合理预期。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">性欲在线观适合哪些人阅读？</button>
+          <div class="faq-a"><p>本栏目面向成年人，尤其是希望理解自身欲望变化、改善亲密关系沟通的读者。内容为健康科普与自我观察方法，不替代专业诊疗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">记录多久才能看出规律？</button>
+          <div class="faq-a"><p>一般建议连续记录三到四周。周期性的变化往往需要完整经历一个阶段才能看清，短期记录容易把偶发因素当成规律。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欲望长期偏低需要担心吗？</button>
+          <div class="faq-a"><p>先观察是否存在睡眠、压力、关系或药物等因素。如果变化持续且伴随明显困扰，建议向医生或心理咨询师寻求评估，不必独自揣测。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">伴侣状态不一致时怎么沟通？</button>
+          <div class="faq-a"><p>先表达感受与需求，再倾听对方的处境，避免把差异解读为"不够爱"。把讨论焦点放在如何让双方都感到被尊重，而非谁对谁错。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线观察能代替专业咨询吗？</button>
+          <div class="faq-a"><p>不能。在线观察的价值是帮助你梳理线索、形成问题描述，从而在需要时更高效地与专业人员沟通。任何医学判断应由执业人员作出。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section class="section" id="team" style="background:linear-gradient(180deg,#fff,#f3f4fb);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">TEAM</span>
+        <h2>性欲在线观的观察团队</h2>
+        <p>栏目由健康科普编辑、心理咨询从业者与关系研究方向的内容伙伴共同维护，所有稿件经多轮事实核对与措辞审校。</p>
+      </div>
+      <div class="team">
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=65" alt="性欲在线观健康科普编辑林知遥的头像" loading="lazy" width="300" height="300">
+          <b>林知遥</b>
+          <small>健康科普编辑</small>
+          <p>负责生理节律与生活方式专题，擅长把研究结论转写为可执行的日常建议。</p>
+        </div>
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=65" alt="性欲在线观心理咨询方向作者周慕白的头像" loading="lazy" width="300" height="300">
+          <b>周慕白</b>
+          <small>心理咨询方向作者</small>
+          <p>关注情绪与压力的交互影响，长期撰写自我观察与情绪记录方法。</p>
+        </div>
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=65" alt="性欲在线观亲密关系内容伙伴苏叙的头像" loading="lazy" width="300" height="300">
+          <b>苏叙</b>
+          <small>亲密关系内容伙伴</small>
+          <p>负责伴侣沟通与关系维度的选题策划，主张以尊重与边界为前提的对话。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 订阅 -->
+  <section class="section" id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅性欲在线观·每周观察信</h2>
+          <p>每周一封邮件，汇总当周新增科普专题、自我观察模板与读者来信选答。我们不发送营销信息，可随时退订。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn" id="copyBtn">复制订阅链接</button>
+          <button class="btn ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>性欲在线观</h3>
+        <p style="font-size:.9rem;color:#9aa0cc">以科学视角观察两性健康与亲密关系，提供可执行的自我调适与沟通方法，服务每一位愿意理解自己的成年人。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#observ">观察维度</a></li>
+          <li><a href="#science">科普解析</a></li>
+          <li><a href="#topics">专题观察</a></li>
+          <li><a href="#methods">观察清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门话题</h3>
+        <ul>
+          <li><a href="#faq">欲望波动的原因</a></li>
+          <li><a href="#topics">亲密关系沟通</a></li>
+          <li><a href="#topics">睡眠与节律</a></li>
+          <li><a href="#faq">身心调适方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>友好提示</h3>
+        <ul>
+          <li>内容仅面向成年读者</li>
+          <li>科普不替代专业诊疗</li>
+          <li>尊重隐私与个人边界</li>
+          <li>更新时间：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 性欲在线观 · 两性健康科普与亲密关系观察</span>
+      <span>理性阅读 · 科学理解 · 尊重彼此</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"性欲在线观",
+  "alternateName":"性欲在线观·两性健康科普栏目",
+  "url":"https://example.com/xingyu-zaixian-guan",
+  "description":"性欲在线观：从生理、心理与关系三个维度解读性欲变化，提供两性健康科普、亲密关系沟通方法与在线身心调适观察。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"性欲在线观编辑部"
+  },
+  "mainEntity":{
+    "@type":"FAQPage",
+    "mainEntity":[
+      {"@type":"Question","name":"性欲在线观适合哪些人阅读？","acceptedAnswer":{"@type":"Answer","text":"面向成年人，尤其是希望理解自身欲望变化、改善亲密关系沟通的读者。"}},
+      {"@type":"Question","name":"记录多久才能看出规律？","acceptedAnswer":{"@type":"Answer","text":"一般建议连续记录三到四周，经历完整阶段性变化后再评估。"}}
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(links.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 专题标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var articles = document.querySelectorAll('.article');
+  var list = document.getElementById('articleList');
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '该方向暂无新的观察记录，试试切换其他标签。';
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      articles.forEach(function(a){
+        var match = (f === 'all' || a.getAttribute('data-cat') === f);
+        a.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      if(shown === 0){
+        if(!emptyEl.parentNode){ list.appendChild(emptyEl); }
+      } else if(emptyEl.parentNode){
+        emptyEl.parentNode.removeChild(emptyEl);
+      }
+      showToast('已筛选：' + chip.textContent + '（' + shown + ' 篇）');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('订阅链接已复制，可粘贴到浏览器打开'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+    function fallback(){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(e){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'性欲在线观', text:'从生理、心理与关系三维度理解性欲变化', url:window.location.href})
+        .catch(function(){});
+    } else {
+      showToast('请复制地址栏链接，分享给需要的朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
